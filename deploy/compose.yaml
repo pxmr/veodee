@@ -14,7 +14,7 @@ name: veodee
 
 services:
   veodee:
-    image: ${VEODEE_IMAGE:-ghcr.io/petermichon/veodee:latest}
+    image: ${VEODEE_IMAGE:-ghcr.io/pxmr/veodee:latest}
     networks:
       edge:
         aliases:

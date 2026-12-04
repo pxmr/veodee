@@ -2,7 +2,7 @@
 
 Veodee is a browser-based YouTube player and playlist manager. There's no account or backend — your playlists and followed channels live in your browser's localStorage.
 
-![License](https://img.shields.io/github/license/petermichon/veodee)
+![License](https://img.shields.io/github/license/pxmr/veodee)
 ![veodee.com](https://img.shields.io/website?url=https://veodee.com&label=veodee.com&up_message=online)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
