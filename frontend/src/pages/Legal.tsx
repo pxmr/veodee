@@ -1,7 +1,8 @@
 import type { ReactNode } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowLeft } from 'lucide-react';
-import { YOUTUBE_TOS_URL, GOOGLE_PRIVACY_URL, REPO_URL } from '@/lib/legal';
+import { YOUTUBE_TOS_URL, GOOGLE_PRIVACY_URL } from '@/lib/legal';
+import { REPO_URL } from '@/lib/repo';
 
 const LAST_UPDATED = 'September 2026';
 
@@ -137,7 +138,7 @@ export function Privacy() {
         <p>
           For questions about this policy, open an issue at{' '}
           <a href={REPO_URL} target="_blank" rel="noopener noreferrer">
-            github.com/petermichon/veodee
+            {REPO_URL.replace(/^https?:\/\//, '')}
           </a>
           .
         </p>
