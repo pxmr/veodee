@@ -4,7 +4,7 @@ import { ArrowLeft } from 'lucide-react';
 import { YOUTUBE_TOS_URL, GOOGLE_PRIVACY_URL } from '@/lib/legal';
 import { REPO_URL } from '@/lib/repo';
 
-const LAST_UPDATED = 'September 2026';
+const LAST_UPDATED = 'December 2026';
 
 function LegalLayout({
   title,
@@ -86,9 +86,10 @@ export function Privacy() {
   return (
     <LegalLayout title="Privacy Policy">
       <p>
-        Veodee is a client-side application. It has no accounts and no backend
-        server, and we do not collect, transmit, or store your personal data on
-        our servers.
+        Veodee is a client-side application. It has no accounts and no
+        application backend, and your playlists, followed channels, and
+        preferences stay in your browser. We use a small self-hosted analytics
+        service to count page views, described below.
       </p>
       <section>
         <h2>Data stored on your device</h2>
@@ -97,6 +98,29 @@ export function Privacy() {
           player settings, and background) are stored locally in your browser's
           localStorage. This data never leaves your device, and you can remove
           it at any time by clearing this site's browser storage.
+        </p>
+      </section>
+      <section>
+        <h2>Site analytics</h2>
+        <p>
+          The site uses a self-hosted Umami instance at{' '}
+          <a
+            href="https://stats.unrom.com"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            stats.unrom.com
+          </a>{' '}
+          to measure aggregate audience size and see which pages are used. It
+          records the page URL, referrer, page title, screen size, language,
+          browser, operating system, device type, and country. Umami is
+          cookieless and stores nothing on your device; it derives an identity
+          server-side from a salted hash of your IP address and user agent. The
+          IP address is used to derive the country and is not stored in the
+          analytics database. Query strings are excluded and the Do Not Track
+          browser signal is honored. This data is not linked to your playlists
+          or viewing activity. Purpose: audience measurement. Legal basis:
+          legitimate interest. Retention: up to 12 months.
         </p>
       </section>
       <section>
@@ -120,7 +144,8 @@ export function Privacy() {
       <section>
         <h2>Cookies and third parties</h2>
         <p>
-          The embedded YouTube player may set cookies or use similar
+          Veodee's own analytics is cookieless and stores nothing on your
+          device. The embedded YouTube player may set cookies or use similar
           technologies. When privacy-enhanced (no-cookie) mode is used, YouTube
           does not store information about you until you play a video.
         </p>
