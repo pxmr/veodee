@@ -13,7 +13,7 @@ name: veodee
 
 services:
   veodee:
-    image: ${VEODEE_IMAGE:-ghcr.io/pxmr/veodee:sha-507c4c8@sha256:e2bc2b60c54679810dd341ba828b8227aedace7ff330c10bf77b83b3c1b2900d}
+    image: ${VEODEE_IMAGE:-ghcr.io/pxmr/veodee:sha-e90c8e1@sha256:b9f0dce147c184c40746dc821a2aee8d723c8cf26449c6c08c5a1a56e08e32b6}
     networks:
       edge:
         aliases:
